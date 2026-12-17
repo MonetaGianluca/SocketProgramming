@@ -25,7 +25,7 @@ public class Receiver {
         int senderPort = packet.getPort();
 
         // Costruisce il messaggio di risposta
-        String reply = "Messaggio ricevuto: " + msg;
+        String reply = msg.toUpperCase();
         byte[] replyData = reply.getBytes();
 
         // Crea il pacchetto di risposta e lo invia al mittente
