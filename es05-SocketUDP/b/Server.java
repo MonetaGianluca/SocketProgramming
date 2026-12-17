@@ -5,7 +5,7 @@ import java.net.InetAddress;
 
 public class Receiver {
 
-    private static final int RECEIVE_PORT = 8698;
+    private static final int RECEIVE_PORT = 1313;
 
     public static void main(String[] args) throws IOException {
         // Apre un socket UDP sulla porta specificata
